@@ -1,0 +1,37 @@
+{
+  "name": "cursor-pretty",
+  "displayName": "Cursor Pretty",
+  "description": "Cozy Girl skin for Cursor",
+  "version": "0.0.2",
+  "publisher": "local",
+  "license": "UNLICENSED",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Themes",
+    "Other"
+  ],
+  "main": "./extension.js",
+  "activationEvents": [
+    "onCommand:cursor-pretty.applyCozyGirlSkin"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "cursor-pretty.applyCozyGirlSkin",
+        "title": "Cursor Pretty: Apply Cozy Girl Skin"
+      }
+    ],
+    "themes": [
+      {
+        "label": "Cozy Girl Blush",
+        "uiTheme": "vs",
+        "path": "./themes/cozy-girl-blush-color-theme.json"
+      }
+    ]
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
